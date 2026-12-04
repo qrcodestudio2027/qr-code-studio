@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Create free QR codes for links, text, email and Wi-Fi. Customize size and download your QR code as PNG.">
+<title>QR Code Studio — Free QR Code Generator</title>
+<style>
+:root{--ink:#18202b;--muted:#687385;--line:#e4e8ee;--paper:#f7f8fa;--accent:#2457d6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}.wrap{max-width:1060px;margin:auto;padding:22px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:20px;letter-spacing:-.5px}.brand span{color:var(--accent)}.tag{font-size:13px;color:var(--muted)}
+main{padding:54px 22px}.hero{text-align:center;max-width:760px;margin:0 auto 34px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.hero h1{font-size:clamp(34px,6vw,54px);line-height:1.05;letter-spacing:-2px;margin:12px 0}.hero p{color:var(--muted);font-size:18px;margin:0}
+.app{max-width:920px;margin:auto;display:grid;grid-template-columns:1.25fr .75fr;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 12px 40px #17243a0c}
+.form{padding:28px}.preview{background:#fbfcfe;border-left:1px solid var(--line);padding:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+label{display:block;font-size:13px;font-weight:700;margin:16px 0 7px}.tabs{display:flex;gap:7px;flex-wrap:wrap}.tab{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:9px;cursor:pointer;font-weight:650;color:#4c5869}.tab.active{background:#edf2ff;color:var(--accent);border-color:#c9d7ff}
+input,textarea,select{width:100%;border:1px solid #d9dfe8;border-radius:10px;padding:12px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:112px;resize:vertical}input:focus,textarea:focus,select:focus{outline:3px solid #2457d622;border-color:var(--accent)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.btn{border:0;border-radius:10px;background:var(--accent);color:white;font-weight:750;padding:13px 18px;cursor:pointer;margin-top:18px;width:100%;font-size:15px}.btn:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#eef2f8;color:#263348}.qrbox{min-height:250px;width:250px;display:grid;place-items:center;background:#fff;border:1px dashed #cbd3df;border-radius:14px;padding:12px}.qrbox canvas,.qrbox img{max-width:100%;height:auto}.placeholder{color:#8b95a5;font-size:14px}.hint{font-size:12px;color:var(--muted);margin-top:12px}.status{font-size:13px;color:var(--muted);min-height:20px;margin-top:10px}
+section.info{max-width:920px;margin:36px auto 0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}section.info h2{margin:0 0 8px;font-size:22px}section.info p,section.info li{color:var(--muted)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}.feature{border:1px solid var(--line);padding:16px;border-radius:12px}.feature b{display:block;margin-bottom:5px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 18px}
+@media(max-width:720px){main{padding:34px 14px}.app{grid-template-columns:1fr}.preview{border-left:0;border-top:1px solid var(--line)}.form,.preview{padding:22px}.features{grid-template-columns:1fr}.row{grid-template-columns:1fr}.wrap{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><div class="brand">QR <span>Code Studio</span></div><div class="tag">Free • Simple • No sign-up</div></nav></div></header>
+<main>
+<div class="hero"><div class="eyebrow">Free online QR code generator</div><h1>Create a QR code in seconds.</h1><p>Make a QR code for a website, plain text, email or Wi-Fi. Preview it and download a PNG.</p></div>
+<div class="app">
+<div class="form">
+<label>Choose QR code type</label>
+<div class="tabs" role="tablist">
+<button class="tab active" data-type="url">Website URL</button><button class="tab" data-type="text">Text</button><button class="tab" data-type="email">Email</button><button class="tab" data-type="wifi">Wi-Fi</button>
+</div>
+<div id="fields"></div>
+<div class="row"><div><label for="size">Image size</label><select id="size"><option value="256">256 × 256</option><option value="384" selected>384 × 384</option><option value="512">512 × 512</option><option value="768">768 × 768</option></select></div><div><label for="dark">QR color</label><input id="dark" type="color" value="#18202b"></div></div>
+<button class="btn" id="generate">Generate QR code</button>
+<div class="status" id="status" aria-live="polite"></div>
+</div>
+<div class="preview"><div class="qrbox" id="qr"><div class="placeholder">Your QR code preview will appear here.</div></div><button class="btn secondary" id="download" disabled>Download PNG</button><div class="hint">Tip: Scan the code with your phone camera before sharing it.</div></div>
+</div>
+<section class="info"><h2>How to use this free QR code maker</h2><p>Select a QR type, enter your information, generate the code and download the PNG file. This tool creates static QR codes that do not expire as long as the encoded destination remains available.</p>
+<div class="features"><div class="feature"><b>Website QR codes</b><span class="hint">Share a URL for a website, menu or landing page.</span></div><div class="feature"><b>Wi-Fi QR codes</b><span class="hint">Let guests connect without typing a password.</span></div><div class="feature"><b>Private by design</b><span class="hint">Your entered content is processed in your browser by this page.</span></div></div>
+</section>
+</main>
+<footer>© <span id="year"></span> QR Code Studio. Free static QR code generator.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const fields=document.getElementById('fields'), qrBox=document.getElementById('qr'), statusEl=document.getElementById('status'), gen=document.getElementById('generate'), dl=document.getElementById('download');
+let type='url', currentText='';
+const templates={
+url:`<label for="url">Website URL</label><input id="url" type="url" placeholder="https://example.com" value="https://example.com">`,
+text:`<label for="text">Your text</label><textarea id="text" placeholder="Type your message here"></textarea>`,
+email:`<label for="email">Email address</label><input id="email" type="email" placeholder="hello@example.com"><label for="subject">Subject (optional)</label><input id="subject" placeholder="Message subject">`,
+wifi:`<label for="ssid">Wi-Fi network name (SSID)</label><input id="ssid" placeholder="Network name"><label for="password">Wi-Fi password</label><input id="password" type="text" placeholder="Password"><label for="security">Security</label><select id="security"><option value="WPA">WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">No password</option></select>`
+};
+function renderFields(){fields.innerHTML=templates[type];document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.type===type));statusEl.textContent='';}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{type=b.dataset.type;renderFields()}));
+function getPayload(){
+if(type==='url'){let v=document.getElementById('url').value.trim();if(!v)throw Error('Enter a website URL.');if(!/^https?:\/\//i.test(v))v='https://'+v;return v;}
+if(type==='text'){let v=document.getElementById('text').value.trim();if(!v)throw Error('Enter some text.');return v;}
+if(type==='email'){let e=document.getElementById('email').value.trim();if(!e)throw Error('Enter an email address.');let s=document.getElementById('subject').value.trim();return `mailto:${e}${s?'?subject='+encodeURIComponent(s):''}`;}
+let ssid=document.getElementById('ssid').value.trim(),pw=document.getElementById('password').value,sec=document.getElementById('security').value;if(!ssid)throw Error('Enter your Wi-Fi network name.');return `WIFI:T:${sec};S:${ssid.replace(/[\\;,:"]/g,'\\$&')};P:${pw.replace(/[\\;,:"]/g,'\\$&')};;`;
+}
+gen.addEventListener('click',()=>{
+try{
+if(!window.QRCode)throw Error('QR library did not load. Check your internet connection and try again.');
+currentText=getPayload();qrBox.innerHTML='';const size=Number(document.getElementById('size').value);
+new QRCode(qrBox,{text:currentText,width:size,height:size,colorDark:document.getElementById('dark').value,colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});
+dl.disabled=false;statusEl.textContent='QR code generated. Scan it to verify the content.';
+}catch(e){statusEl.textContent=e.message;dl.disabled=true;}
+});
+dl.addEventListener('click',()=>{
+const canvas=qrBox.querySelector('canvas');const img=qrBox.querySelector('img');
+let data=canvas?canvas.toDataURL('image/png'):img?.src;if(!data){statusEl.textContent='Generate a QR code first.';return;}
+const a=document.createElement('a');a.href=data;a.download='qr-code.png';document.body.appendChild(a);a.click();a.remove();
+});
+document.getElementById('year').textContent=new Date().getFullYear();renderFields();
+</script>
+</body></html>
