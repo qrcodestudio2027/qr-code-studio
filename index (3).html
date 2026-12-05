@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free QR Code Generator with Logo, PNG &amp; SVG | QR Code Studio</title>
+<meta name="description" content="Free QR code generator for links, Wi-Fi, WhatsApp, email, phone, SMS, text and contacts. Add a logo, choose colors, download PNG or SVG. No sign-up.">
+<link rel="canonical" href="https://qrcodestudio2027.github.io/qr-code-studio/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0f5a3a">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- Content Security Policy: the page may only load the QR library from the two CDNs below and may not send data anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code Studio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="QR Code Studio: Free QR Code Generator with Logo, PNG &amp; SVG">
+<meta property="og:description" content="Create customizable QR codes for links, Wi-Fi, WhatsApp, contacts and more. Download PNG or SVG. Free, private, no sign-up.">
+<meta property="og:url" content="https://qrcodestudio2027.github.io/qr-code-studio/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="QR Code Studio: Free QR Code Generator">
+<meta name="twitter:description" content="Customizable QR codes with logo support. Download PNG or SVG. Free and private.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5a3a'/%3E%3Cpath fill='%23fff' d='M6 6h8v8H6zM18 6h8v8h-8zM6 18h8v8H6zM18 18h4v4h-4zM24 24h2v2h-2zM22 22h2v2h-2z'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"QR Code Studio","url":"https://qrcodestudio2027.github.io/qr-code-studio/","description":"Free browser-based QR code generator for website links, text, email, Wi-Fi, phone, SMS, WhatsApp and contact cards, with custom colors, an optional center logo, and PNG and SVG downloads.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (modern web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this QR code generator really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no sign-up, no watermark and no limit on how many codes you create."}},{"@type":"Question","name":"Do the QR codes expire?","acceptedAnswer":{"@type":"Answer","text":"No. These are static codes: the information is encoded directly in the pattern. A website code keeps working as long as the website stays online."}},{"@type":"Question","name":"Can I change a QR code after I have printed it?","acceptedAnswer":{"@type":"Answer","text":"No. A static code cannot be edited, because the data is the pattern itself. If the destination might change, point the code at a web address you control, or create and print a new code. This tool does not offer dynamic codes or scan tracking."}},{"@type":"Question","name":"What is the difference between PNG and SVG?","acceptedAnswer":{"@type":"Answer","text":"PNG is a pixel image that works everywhere, from slides to social posts. SVG is a vector file that can be scaled to any size without blurring, which makes it the better choice for print."}},{"@type":"Question","name":"Will my QR code still scan with a logo?","acceptedAnswer":{"@type":"Answer","text":"Usually, yes. When you add a logo the generator uses the highest error correction level and keeps the logo small. Keep your colors high-contrast, use a dark code on a light background, and always test the final file."}},{"@type":"Question","name":"Which colors scan best?","acceptedAnswer":{"@type":"Answer","text":"A dark code on a light background is the most reliable. Avoid light codes on dark backgrounds and low-contrast pairs such as yellow on white. The tool warns you when contrast looks weak."}},{"@type":"Question","name":"How do I make a Wi-Fi QR code?","acceptedAnswer":{"@type":"Answer","text":"Select Wi-Fi, enter the network name and password, and choose the security type shown on your router (usually WPA/WPA2). Guests can scan it with their phone camera to join without typing."}},{"@type":"Question","name":"What should I include in a WhatsApp QR code number?","acceptedAnswer":{"@type":"Answer","text":"Enter the full number with the country code, for example 919876543210 for India. Leave out spaces, dashes and the leading plus sign. You can also add a message that is pre-filled when the chat opens."}},{"@type":"Question","name":"How big should I print a QR code?","acceptedAnswer":{"@type":"Answer","text":"As a rule of thumb, make the code at least 2 cm (about 0.8 inch) wide, and allow about 1 cm of width for every 10 cm of scanning distance. Keep the blank border around the code and test the printed result with more than one phone."}},{"@type":"Question","name":"Is my information private?","acceptedAnswer":{"@type":"Answer","text":"What you type and the logo you upload are processed in your browser and are not uploaded by this page. The only outside request is the open-source QR library file, which is loaded from a public CDN. Remember that anyone who scans a code can read what is inside it, so avoid encoding secrets you would not want to share."}}]}</script>
+<style>
+:root{--bg:#f8f7f3;--panel:#fff;--ink:#1d2320;--muted:#566159;--line:#e3e1d9;--green:#0f5a3a;--green-d:#0a4229;--soft:#e8f1ec;--err:#a32d1f;--warn:#7d5200;--r:12px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+:focus-visible{outline:3px solid #0f5a3a77;outline-offset:2px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--green);color:#fff;padding:10px 16px;border-radius:0 0 10px 10px;z-index:50;text-decoration:none;font-weight:600}
+.skip:focus{top:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:20;background:#f8f7f3ee;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:18px;letter-spacing:-.3px;color:var(--ink);text-decoration:none}
+.logo{width:28px;height:28px;flex:none}
+nav.main{display:flex;gap:22px}
+nav.main a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
+nav.main a:hover{color:var(--ink)}
+.hero{padding:36px 0 22px}
+.hero h1{font-size:clamp(28px,3.6vw,42px);line-height:1.1;letter-spacing:-.03em;margin:0 0 10px;font-weight:750}
+.hero p{font-size:17px;color:var(--muted);margin:0;max-width:680px}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"form preview" "custom preview";background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px #1d232008,0 16px 40px -20px #1d232022;overflow:hidden}
+.form{grid-area:form;padding:24px 28px 22px;min-width:0}
+.preview{grid-area:preview;border-left:1px solid var(--line);background:#fbfbf8;padding:24px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.prev-in{position:sticky;top:84px;width:100%;display:flex;flex-direction:column;align-items:center;gap:14px}
+h2.sec{font-size:13px;font-weight:700;color:var(--muted);margin:0 0 10px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:#fff;color:#38433c;padding:8px 12px;min-height:40px;border-radius:9px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tab:hover{border-color:#b9beb3}
+.tab[aria-selected=true]{background:var(--green);border-color:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;margin-top:12px}
+.full{grid-column:1/-1}
+.fld label,.opt label{display:block;font-size:13px;font-weight:650;margin:10px 0 6px}
+input[type=text],input[type=email],input[type=url],input[type=tel],textarea,select{width:100%;border:1px solid #d0d4ca;border-radius:10px;padding:11px 12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#808a83}
+input:focus,textarea:focus,select:focus{outline:3px solid #0f5a3a22;border-color:var(--green)}
+input:disabled{background:#f1f2ed;color:#808a83;cursor:not-allowed}
+input.invalid,textarea.invalid{border-color:var(--err)}
+.ferr{margin:6px 0 0;font-size:13px;color:var(--err)}
+.check{display:flex;align-items:center;gap:8px;margin-top:6px;min-height:44px}
+.check label{margin:0;font-weight:500;font-size:14px}
+.check input{width:20px;height:20px;accent-color:var(--green)}
+.custom{grid-area:custom;border-top:1px solid var(--line);padding:18px 28px 26px;min-width:0}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+input[type=color]{width:100%;height:44px;padding:4px;border:1px solid #d0d4ca;border-radius:10px;background:#fff;cursor:pointer}
+.logo-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}
+input[type=file]{font:inherit;font-size:14px;color:var(--muted);max-width:100%}
+input[type=file]::file-selector-button{font:inherit;font-weight:600;font-size:14px;margin-right:10px;padding:8px 14px;border:1px solid #d0d4ca;border-radius:9px;background:#fff;color:var(--ink);cursor:pointer}
+.btn{border:1px solid transparent;border-radius:10px;font:inherit;font-weight:650;font-size:15px;padding:12px 18px;min-height:44px;cursor:pointer;background:var(--green);color:#fff}
+.btn:hover:not(:disabled){background:var(--green-d)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:#fff;color:var(--ink);border-color:#d0d4ca}
+.btn.ghost:hover:not(:disabled){background:#f1f2ed}
+.btn.small{padding:8px 14px;font-size:14px;min-height:40px}
+.gen{width:100%;margin-top:16px}
+.qrbox{width:100%;max-width:300px;aspect-ratio:1;display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.qrbox canvas{width:100%;height:auto;display:block}
+.ph{color:#5f6963;font-size:14px;text-align:center;padding:12px}
+.ph .btn{margin-top:10px}
+.dl .btn{padding:12px 6px;white-space:nowrap}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:300px}
+.msg{font-size:13px;min-height:20px;color:var(--muted);width:100%;text-align:center}
+.msg.err{color:var(--err)}.msg.ok{color:var(--green)}
+.warn{font-size:13px;color:var(--warn);text-align:center;max-width:300px}
+.meta{font-size:13px;color:var(--muted);text-align:center;max-width:300px}
+section.block{padding:72px 0 0}
+section.block h2{font-size:clamp(26px,3.6vw,36px);line-height:1.15;letter-spacing:-.025em;margin:0 0 12px}
+section.block>.wrap>p.lead{color:var(--muted);max-width:620px;margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards.c4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--green);font-weight:750;font-size:14px;margin-bottom:12px}
+.steps h3{margin:0 0 6px;font-size:17px}.steps p{margin:0;color:var(--muted);font-size:15px}
+.faq{max-width:780px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--green);font-size:20px;line-height:1.2}
+details[open] summary:after{content:"\2212"}
+details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+footer{margin-top:96px;border-top:1px solid var(--line);background:#f1f0ea;padding:44px 0 30px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h2{font-size:14px;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}
+footer a{color:var(--muted);text-decoration:none;font-size:14px}footer a:hover{color:var(--green)}
+footer p{color:var(--muted);font-size:14px;margin:8px 0 0;max-width:340px}
+.copy{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.copy p{max-width:none;font-size:13px;margin:0 0 6px}
+.nojs{margin:0 0 20px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:#fff;color:var(--err)}
+@media(max-width:1000px){.cards.c4{grid-template-columns:repeat(2,1fr)}.app{grid-template-columns:minmax(0,1fr) 300px}.form,.custom{padding-left:22px;padding-right:22px}}
+@media(max-width:860px){
+.app{grid-template-columns:minmax(0,1fr);grid-template-areas:"form" "preview" "custom"}
+.preview{border-left:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.prev-in{position:static}
+.cards,.steps{grid-template-columns:1fr}.cards.c4{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}
+html{scroll-padding-top:12px}
+header.top{position:static}
+header.top .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:2px;gap:0 16px}
+nav.main{order:3;width:100%;overflow-x:auto;gap:20px;white-space:nowrap}
+}
+@media(max-width:560px){
+.wrap{padding:0 14px}.hero{padding:20px 0 16px}.hero p{font-size:16px}
+.form{padding:18px 16px 18px}.custom{padding:16px 16px 20px}.preview{padding:18px 16px}
+.grid{grid-template-columns:1fr}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:6px}
+.tab{padding:8px 6px;font-size:13px;min-height:44px;text-align:center;min-width:0}
+.opts{grid-template-columns:1fr 1fr}.opts .opt:nth-child(3){grid-column:1/-1}
+.cards.c4{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}
+section.block{padding-top:52px}.qrbox{max-width:280px}.dl,.warn,.meta{max-width:280px}
+footer{margin-top:64px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.linkcard{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.linkcard:hover{border-color:var(--green);box-shadow:0 10px 24px -14px #0f5a3a55;transform:translateY(-2px)}
+.linkcard h3{color:var(--green)}
+.linkcard .go{margin-top:14px;font-size:14px;font-weight:650;color:var(--green)}
+.linkcard:focus-visible{outline:3px solid #0f5a3a77;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.linkcard{transition:none}.linkcard:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#generator">Skip to the QR code generator</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" aria-label="QR Code Studio home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f5a3a"/><path fill="#fff" d="M6 6h8v8H6zM18 6h8v8h-8zM6 18h8v8H6zM18 18h4v4h-4zM24 24h2v2h-2zM22 22h2v2h-2z"/></svg>QR Code Studio</a>
+<nav class="main" aria-label="Main"><a href="#generator">Generator</a><a href="#features">Features</a><a href="#types">QR types</a><a href="#tips">Tips</a><a href="#faq">FAQ</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<h1>Free QR code generator with your logo and colors</h1>
+<p>Make QR codes for links, Wi-Fi, WhatsApp, contacts and more. Download sharp PNG or SVG files. No account, no watermark, and what you type stays in your browser.</p>
+</div>
+<noscript><p class="nojs">The QR code generator needs JavaScript. Please enable JavaScript in your browser and reload this page.</p></noscript>
+
+<div class="app" id="generator" role="region" aria-label="QR code generator">
+<div class="form">
+<h2 class="sec" id="typeLabel">QR code type</h2>
+<div class="tabs" role="tablist" aria-labelledby="typeLabel" id="tabs"><button type="button" role="tab" class="tab" id="tab-url" data-type="url" aria-selected="true" aria-controls="fields" tabindex="0">Website URL</button><button type="button" role="tab" class="tab" id="tab-text" data-type="text" aria-selected="false" aria-controls="fields" tabindex="-1">Text</button><button type="button" role="tab" class="tab" id="tab-email" data-type="email" aria-selected="false" aria-controls="fields" tabindex="-1">Email</button><button type="button" role="tab" class="tab" id="tab-wifi" data-type="wifi" aria-selected="false" aria-controls="fields" tabindex="-1">Wi-Fi</button><button type="button" role="tab" class="tab" id="tab-phone" data-type="phone" aria-selected="false" aria-controls="fields" tabindex="-1">Phone</button><button type="button" role="tab" class="tab" id="tab-sms" data-type="sms" aria-selected="false" aria-controls="fields" tabindex="-1">SMS</button><button type="button" role="tab" class="tab" id="tab-whatsapp" data-type="whatsapp" aria-selected="false" aria-controls="fields" tabindex="-1">WhatsApp</button><button type="button" role="tab" class="tab" id="tab-vcard" data-type="vcard" aria-selected="false" aria-controls="fields" tabindex="-1">Contact</button></div>
+<div class="grid" id="fields" role="tabpanel" aria-labelledby="tab-url"></div>
+
+<button class="btn gen" id="gen" type="button">Generate QR code</button>
+</div>
+
+<div class="preview"><div class="prev-in">
+<div class="qrbox" id="qr"><div class="ph">Fill in the details and your QR code appears here.</div></div>
+<div class="msg" id="msg" aria-live="polite"></div>
+<div class="warn" id="warn" role="status"></div>
+<div class="dl"><button class="btn" id="dlPng" type="button" disabled>Download PNG</button><button class="btn ghost" id="dlSvg" type="button" disabled>Download SVG</button></div>
+<div class="meta">Test the code with your phone camera before printing or sharing.</div>
+</div></div>
+<div class="custom">
+<h2 class="sec">Customize</h2>
+<div class="opts">
+<div class="opt"><label for="fg">QR color</label><input type="color" id="fg" value="#1d2320"></div>
+<div class="opt"><label for="bg">Background</label><input type="color" id="bg" value="#ffffff"></div>
+<div class="opt"><label for="size">Download size</label><select id="size"><option value="256">256 × 256 px</option><option value="384">384 × 384 px</option><option value="512" selected>512 × 512 px</option><option value="768">768 × 768 px</option><option value="1024">1024 × 1024 px</option></select></div>
+</div>
+<div class="opt"><label for="logo">Logo in the center (optional)</label>
+<div class="logo-row"><input type="file" id="logo" accept="image/png,image/jpeg,image/webp,image/svg+xml"><button type="button" class="btn ghost small" id="rmLogo" hidden>Remove logo</button></div></div>
+</div>
+</div>
+</div>
+
+<section class="block" id="features"><div class="wrap">
+<h2>Everything you need for a QR code that scans</h2>
+<p class="lead">Eight code types, simple branding, and print-ready downloads in one page.</p>
+<div class="cards">
+<article class="card"><h3>Eight QR code types</h3><p>Website, text, email, Wi-Fi, phone, SMS, WhatsApp and contact cards (vCard).</p></article>
+<article class="card"><h3>Logo and color options</h3><p>Pick your own colors and place a logo in the center. Error correction switches to its highest level when a logo is used.</p></article>
+<article class="card"><h3>PNG and SVG downloads</h3><p>Use PNG for screens and documents. Use SVG for posters, packaging and anything that must stay sharp at any size.</p></article>
+<article class="card"><h3>Sizes up to 1024 px</h3><p>Choose 256, 384, 512, 768 or 1024 pixels. Files download at exactly the size you select.</p></article>
+<article class="card"><h3>Private by design</h3><p>Codes are created in your browser. What you type and the logo you upload are not sent to a server by this page.</p></article>
+<article class="card"><h3>Static codes that don't expire</h3><p>The data is stored in the code itself, so there are no scan limits, subscriptions or tracking links.</p></article>
+</div></div></section>
+
+<section class="block" id="types"><div class="wrap">
+<h2>What each QR code type does</h2>
+<p class="lead">Pick the type that matches what you want a phone to do after scanning.</p>
+<div class="cards c4">
+<article class="card"><h3>Website URL</h3><p>Opens a web page in the phone's browser. Best for menus, portfolios, landing pages and forms.</p></article>
+<article class="card"><h3>Text</h3><p>Shows plain text, such as an instruction, a code or a short note (up to 1,000 characters).</p></article>
+<article class="card"><h3>Email</h3><p>Opens a new message with the recipient, and an optional subject and message, already filled in.</p></article>
+<article class="card"><h3>Wi-Fi</h3><p>Lets guests join your network by scanning, without typing the name or password.</p></article>
+<article class="card"><h3>Phone</h3><p>Starts a call to the number once the person confirms on their phone.</p></article>
+<article class="card"><h3>SMS</h3><p>Opens a text message to a number with an optional pre-filled message.</p></article>
+<article class="card"><h3>WhatsApp</h3><p>Opens a WhatsApp chat with your number and an optional first message.</p></article>
+<article class="card"><h3>Contact card</h3><p>Offers to save a contact with name, company, job title, phone, email and website.</p></article>
+</div></div></section>
+
+<section class="block" id="guides"><div class="wrap">
+<h2>Popular QR code guides and tools</h2>
+<p class="lead">Need something more specific? These pages walk you through the most common QR code projects.</p>
+<div class="cards">
+<a class="card linkcard" href="wifi-qr-code-generator.html"><h3>Wi-Fi QR Code Generator</h3><p>Let guests join your network by scanning. Includes how to scan on Android and iPhone, plus troubleshooting.</p><span class="go">Open the Wi-Fi guide &rarr;</span></a>
+<a class="card linkcard" href="qr-code-generator-with-logo.html"><h3>QR Code Generator With Logo</h3><p>Add your brand logo to the center of a QR code, with design tips so it still scans reliably.</p><span class="go">Open the logo guide &rarr;</span></a>
+<a class="card linkcard" href="text-to-qr.html"><h3>Text to QR Code</h3><p>Turn any note, message or instruction into a QR code that shows the text when scanned.</p><span class="go">Open Text to QR &rarr;</span></a>
+</div></div></section>
+
+<section class="block" id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="lead">Three steps, usually under a minute.</p>
+<ol class="steps">
+<li><h3>Choose a type and add details</h3><p>Pick what the code should do, then fill in the fields. Mistakes are flagged as you go.</p></li>
+<li><h3>Customize the look</h3><p>Set colors and size, and add a logo if you like. The preview updates live.</p></li>
+<li><h3>Download and test</h3><p>Save a PNG or SVG, then scan it with a phone before you print or publish it.</p></li>
+</ol></div></section>
+
+<section class="block" id="tips"><div class="wrap">
+<h2>Tips for a code that scans every time</h2>
+<p class="lead">Most scanning problems come from the same few causes.</p>
+<div class="cards">
+<article class="card"><h3>Keep the blank border</h3><p>The empty margin around the code is part of it. Do not crop it, and do not place text or images right against the edge.</p></article>
+<article class="card"><h3>Use strong contrast</h3><p>Dark code on a light background works on every scanner. Inverted or pastel color pairs may fail on some apps.</p></article>
+<article class="card"><h3>Keep the logo small</h3><p>The center logo hides part of the pattern. A simple, compact logo is safer than a detailed one.</p></article>
+<article class="card"><h3>Shorter content scans easier</h3><p>Long text or long links create a denser pattern. Shorten the link or choose a larger size if the code looks crowded.</p></article>
+<article class="card"><h3>Use SVG for print</h3><p>Vector files stay sharp on posters and packaging. Use a PNG at 1024 px for documents and screens.</p></article>
+<article class="card"><h3>Test before you print</h3><p>Scan the final file with at least two different phones, and scan a printed sample at its real size.</p></article>
+</div></div></section>
+
+<section class="block" id="faq"><div class="wrap">
+<h2>Frequently asked questions</h2>
+<p class="lead">Short answers to the things people ask most.</p>
+<div class="faq" id="faqList">
+<details><summary>Is this QR code generator really free?</summary><p>Yes. There is no sign-up, no watermark and no limit on how many codes you create.</p></details>
+<details><summary>Do the QR codes expire?</summary><p>No. These are static codes: the information is encoded directly in the pattern. A website code keeps working as long as the website stays online.</p></details>
+<details><summary>Can I change a QR code after I have printed it?</summary><p>No. A static code cannot be edited, because the data is the pattern itself. If the destination might change, point the code at a web address you control, or create and print a new code. This tool does not offer dynamic codes or scan tracking.</p></details>
+<details><summary>What is the difference between PNG and SVG?</summary><p>PNG is a pixel image that works everywhere, from slides to social posts. SVG is a vector file that can be scaled to any size without blurring, which makes it the better choice for print.</p></details>
+<details><summary>Will my QR code still scan with a logo?</summary><p>Usually, yes. When you add a logo the generator uses the highest error correction level and keeps the logo small. Keep your colors high-contrast, use a dark code on a light background, and always test the final file.</p></details>
+<details><summary>Which colors scan best?</summary><p>A dark code on a light background is the most reliable. Avoid light codes on dark backgrounds and low-contrast pairs such as yellow on white. The tool warns you when contrast looks weak.</p></details>
+<details><summary>How do I make a Wi-Fi QR code?</summary><p>Select Wi-Fi, enter the network name and password, and choose the security type shown on your router (usually WPA/WPA2). Guests can scan it with their phone camera to join without typing.</p></details>
+<details><summary>What should I include in a WhatsApp QR code number?</summary><p>Enter the full number with the country code, for example 919876543210 for India. Leave out spaces, dashes and the leading plus sign. You can also add a message that is pre-filled when the chat opens.</p></details>
+<details><summary>How big should I print a QR code?</summary><p>As a rule of thumb, make the code at least 2 cm (about 0.8 inch) wide, and allow about 1 cm of width for every 10 cm of scanning distance. Keep the blank border around the code and test the printed result with more than one phone.</p></details>
+<details><summary>Is my information private?</summary><p>What you type and the logo you upload are processed in your browser and are not uploaded by this page. The only outside request is the open-source QR library file, which is loaded from a public CDN. Remember that anyone who scans a code can read what is inside it, so avoid encoding secrets you would not want to share.</p></details>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f5a3a"/><path fill="#fff" d="M6 6h8v8H6zM18 6h8v8h-8zM6 18h8v8H6zM18 18h4v4h-4zM24 24h2v2h-2zM22 22h2v2h-2z"/></svg>QR Code Studio</a><p>A free, private QR code generator that runs in your browser.</p></div>
+<div><h2>Explore</h2><ul><li><a href="#generator">Create a QR code</a></li><li><a href="#features">Features</a></li><li><a href="#types">QR code types</a></li><li><a href="#how">How it works</a></li><li><a href="#tips">Tips</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+<div><h2>Popular QR codes</h2><ul><li><a href="#generator" data-go="url">Website URL</a></li><li><a href="#generator" data-go="wifi">Wi-Fi</a></li><li><a href="#generator" data-go="whatsapp">WhatsApp</a></li><li><a href="#generator" data-go="vcard">Contact card</a></li><li><a href="wifi-qr-code-generator.html">Wi-Fi QR code guide</a></li><li><a href="qr-code-generator-with-logo.html">QR code with logo</a></li><li><a href="text-to-qr.html">Text to QR code</a></li></ul></div>
+</div>
+<div class="copy"><p>© <span id="year">2026</span> QR Code Studio. What you enter is processed in your browser and is not uploaded by this page.</p><p>QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p></div>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)};
+var tabsEl=$('#tabs'),fieldsEl=$('#fields'),qrBox=$('#qr'),msgEl=$('#msg'),warnEl=$('#warn'),
+    dlPng=$('#dlPng'),dlSvg=$('#dlSvg'),logoIn=$('#logo'),rmLogo=$('#rmLogo');
+var PH='<div class="ph">Fill in the details and your QR code appears here.</div>';
+var type='url',logo=null,cur=null,timer=null,saved={},lib='loading'; /* lib: loading | ready | failed */
+var QZ=4;          /* quiet zone, in modules (QR standard minimum) */
+var PREVIEW_PX=600; /* preview canvas resolution; downloads are drawn separately at the chosen size */
+
+/* ---------- field definitions ---------- */
+var TYPES={
+ url:{label:'Website URL',f:[{id:'url',label:'Website address',ph:'https://example.com',value:'https://example.com',im:'url',nc:1}]},
+ text:{label:'Text',f:[{id:'text',label:'Your text',tag:'textarea',ph:'Type your message here',max:1000}]},
+ email:{label:'Email',f:[{id:'email',label:'Email address',type:'email',ph:'hello@example.com',nc:1},{id:'subject',label:'Subject (optional)',ph:'Message subject'},{id:'body',label:'Message (optional)',tag:'textarea',ph:'Pre-filled message',max:500}]},
+ wifi:{label:'Wi-Fi',f:[{id:'ssid',label:'Network name (SSID)',ph:'My home network',half:1,nc:1},{id:'pass',label:'Password',ph:'Network password',half:1,nc:1},{id:'sec',label:'Security',tag:'select',opts:[['WPA','WPA/WPA2/WPA3'],['WEP','WEP'],['nopass','No password']],half:1},{id:'hidden',label:'Hidden network',tag:'check',half:1}]},
+ phone:{label:'Phone',f:[{id:'phone',label:'Phone number',type:'tel',ph:'+91 98765 43210',im:'tel',nc:1}]},
+ sms:{label:'SMS',f:[{id:'phone',label:'Phone number',type:'tel',ph:'+91 98765 43210',im:'tel',nc:1},{id:'msg',label:'Message (optional)',tag:'textarea',ph:'Pre-filled text message',max:300}]},
+ whatsapp:{label:'WhatsApp',f:[{id:'phone',label:'WhatsApp number with country code',ph:'919876543210',im:'tel',nc:1},{id:'msg',label:'Message (optional)',tag:'textarea',ph:'Pre-filled message',max:500}]},
+ vcard:{label:'Contact',f:[{id:'first',label:'First name',half:1},{id:'last',label:'Last name',half:1},{id:'org',label:'Company',half:1},{id:'title',label:'Job title',half:1},{id:'phone',label:'Phone',type:'tel',half:1,im:'tel',nc:1},{id:'email',label:'Email',type:'email',half:1,nc:1},{id:'site',label:'Website',ph:'https://example.com',im:'url',nc:1}]}
+};
+var TYPE_KEYS=Object.keys(TYPES);
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function fieldHTML(f){
+ var id='f-'+f.id,cls=f.half?'fld':'fld full',c,err='<p class="ferr" id="e-'+f.id+'" hidden></p>';
+ if(f.tag==='check')return '<div class="check"><input type="checkbox" id="'+id+'"><label for="'+id+'">'+f.label+'</label></div>';
+ if(f.tag==='textarea')c='<textarea id="'+id+'" placeholder="'+esc(f.ph||'')+'" maxlength="'+(f.max||1000)+'"></textarea>';
+ else if(f.tag==='select')c='<select id="'+id+'">'+f.opts.map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>'}).join('')+'</select>';
+ else c='<input id="'+id+'" type="'+(f.type||'text')+'" placeholder="'+esc(f.ph||'')+'" value="'+esc(f.value||'')+'"'+(f.im?' inputmode="'+f.im+'"':'')+(f.nc?' autocapitalize="off" autocorrect="off" spellcheck="false"':'')+' autocomplete="off">';
+ return '<div class="'+cls+'"><label for="'+id+'">'+f.label+'</label>'+c+err+'</div>';
+}
+
+/* Keep what the person typed when they switch tabs and come back. */
+function saveFields(){
+ var s={};TYPES[type].f.forEach(function(f){var el=document.getElementById('f-'+f.id);if(el)s[f.id]=f.tag==='check'?el.checked:el.value});
+ saved[type]=s;
+}
+function restoreFields(){
+ var s=saved[type];if(!s)return;
+ TYPES[type].f.forEach(function(f){var el=document.getElementById('f-'+f.id);if(!el||!(f.id in s))return;if(f.tag==='check')el.checked=s[f.id];else el.value=s[f.id]});
+}
+function syncWifi(){
+ var sec=document.getElementById('f-sec'),pw=document.getElementById('f-pass');
+ if(type==='wifi'&&sec&&pw)pw.disabled=(sec.value==='nopass');
+}
+function setType(t){
+ if(fieldsEl.firstChild)saveFields();
+ type=t;
+ TYPE_KEYS.forEach(function(k){var b=document.getElementById('tab-'+k),on=(k===t);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+ fieldsEl.setAttribute('aria-labelledby','tab-'+t);
+ fieldsEl.innerHTML=TYPES[t].f.map(fieldHTML).join('');
+ restoreFields();syncWifi();setMsg('');update(false);
+}
+tabsEl.addEventListener('click',function(e){var b=e.target.closest('.tab');if(b)setType(b.dataset.type)});
+tabsEl.addEventListener('keydown',function(e){
+ var i=TYPE_KEYS.indexOf(type),n;
+ if(e.key==='ArrowRight')n=(i+1)%TYPE_KEYS.length;
+ else if(e.key==='ArrowLeft')n=(i-1+TYPE_KEYS.length)%TYPE_KEYS.length;
+ else if(e.key==='Home')n=0;else if(e.key==='End')n=TYPE_KEYS.length-1;else return;
+ e.preventDefault();setType(TYPE_KEYS[n]);document.getElementById('tab-'+TYPE_KEYS[n]).focus();
+});
+document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(){setType(a.dataset.go)})});
+
+/* ---------- validation / payload builders ---------- */
+function bad(id,m){var e=new Error(m);e.field=id;throw e}
+function v(id){var el=document.getElementById('f-'+id);return el?el.value:''}
+function checked(id){var el=document.getElementById('f-'+id);return !!(el&&el.checked)}
+function cleanPhone(raw,id){var p=raw.replace(/[\s().\-]/g,'');if(!/^\+?\d{5,15}$/.test(p))bad(id,'Enter a valid phone number (5 to 15 digits, optional + at the start).');return p}
+function isEmail(s){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s)}
+function fixUrl(u,id,req){
+ u=u.trim();if(!u){if(req)bad(id,'Enter a website address.');return ''}
+ if(!/^https?:\/\//i.test(u))u='https://'+u;
+ var x;try{x=new URL(u)}catch(e){bad(id,'That website address does not look valid.')}
+ if(!/\./.test(x.hostname)&&x.hostname!=='localhost')bad(id,'That website address does not look valid. Example: example.com');
+ return u;
+}
+var enc=encodeURIComponent;
+function wifiEsc(s){return s.replace(/[\\;,:"]/g,'\\$&')}
+function vEsc(s){return s.replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n')}
+var BUILD={
+ url:function(){return fixUrl(v('url'),'url',true)},
+ text:function(){var t=v('text').trim();if(!t)bad('text','Enter some text.');return t},
+ email:function(){
+  var e=v('email').trim();if(!e)bad('email','Enter an email address.');if(!isEmail(e))bad('email','Enter a valid email address, like name@example.com.');
+  var p=[],s=v('subject').trim(),b=v('body').trim();if(s)p.push('subject='+enc(s));if(b)p.push('body='+enc(b));
+  return 'mailto:'+e.replace(/[?&#%]/g,enc)+(p.length?'?'+p.join('&'):'');
+ },
+ wifi:function(){
+  var ssid=v('ssid').trim(),pw=v('pass'),sec=v('sec');
+  if(!ssid)bad('ssid','Enter your Wi-Fi network name.');
+  if(sec!=='nopass'){if(!pw)bad('pass','Enter the Wi-Fi password, or choose "No password".');if(sec==='WPA'&&pw.length<8)bad('pass','WPA passwords must be at least 8 characters.')}
+  return 'WIFI:T:'+sec+';S:'+wifiEsc(ssid)+';'+(sec==='nopass'?'':'P:'+wifiEsc(pw)+';')+(checked('hidden')?'H:true;':'')+';';
+ },
+ phone:function(){var r=v('phone').trim();if(!r)bad('phone','Enter a phone number.');return 'tel:'+cleanPhone(r,'phone')},
+ sms:function(){var r=v('phone').trim();if(!r)bad('phone','Enter a phone number.');var m=v('msg').trim();return 'SMSTO:'+cleanPhone(r,'phone')+(m?':'+m:'')},
+ whatsapp:function(){
+  var r=v('phone').trim();if(!r)bad('phone','Enter a WhatsApp number with country code.');
+  var d=r.replace(/\D/g,'').replace(/^0+/,'');if(d.length<7||d.length>15)bad('phone','Enter the full number with country code, 7 to 15 digits. Example: 919876543210');
+  var m=v('msg').trim();return 'https://wa.me/'+d+(m?'?text='+enc(m):'');
+ },
+ vcard:function(){
+  var fn=v('first').trim(),ln=v('last').trim(),org=v('org').trim(),ti=v('title').trim(),ph=v('phone').trim(),em=v('email').trim(),site=v('site');
+  if(!fn&&!ln)bad('first','Enter at least a first or last name.');
+  if(em&&!isEmail(em))bad('email','Enter a valid email address, like name@example.com.');
+  var L=['BEGIN:VCARD','VERSION:3.0','N:'+vEsc(ln)+';'+vEsc(fn)+';;;','FN:'+vEsc((fn+' '+ln).trim())];
+  if(org)L.push('ORG:'+vEsc(org));if(ti)L.push('TITLE:'+vEsc(ti));
+  if(ph)L.push('TEL;TYPE=CELL:'+cleanPhone(ph,'phone'));
+  if(em)L.push('EMAIL:'+em);
+  var u=fixUrl(site,'site',false);if(u)L.push('URL:'+u);
+  L.push('END:VCARD');return L.join('\r\n');
+ }
+};
+
+/* ---------- QR engine ---------- */
+/* Encode text as UTF-8 so accents, Hindi, currency signs and emoji scan correctly. */
+function utf8Bytes(s){
+ if(window.TextEncoder)return Array.prototype.slice.call(new TextEncoder().encode(s));
+ var b=unescape(encodeURIComponent(s)),o=[],i;for(i=0;i<b.length;i++)o.push(b.charCodeAt(i));return o;
+}
+function makeQR(text,withLogo){
+ var levels=withLogo?['H']:['M','L'];
+ for(var i=0;i<levels.length;i++){try{var q=qrcode(0,levels[i]);q.addData(text);q.make();return q}catch(e){}}
+ throw new Error(withLogo?'There is too much content for a QR code with a logo. Shorten the content or remove the logo.':'There is too much content for one QR code. Please shorten it.');
+}
+/* Logo size in modules: 20% of the code width plus a small padding box (about 6% of the area). */
+function logoGeom(n){var L=n*.2;return{L:L,pad:L*.14}}
+/* Whole-pixel modules keep every square the same size, which scanners prefer. */
+function drawCanvas(q,size,fg,bg,lg){
+ var n=q.getModuleCount(),t=n+QZ*2,m=Math.max(1,Math.floor(size/t)),off=Math.floor((size-m*n)/2),
+     c=document.createElement('canvas');
+ c.width=c.height=size;var x=c.getContext('2d');
+ x.fillStyle=bg;x.fillRect(0,0,size,size);x.fillStyle=fg;
+ for(var r=0;r<n;r++){var k=0;while(k<n){if(q.isDark(r,k)){var s=k;while(k<n&&q.isDark(r,k))k++;x.fillRect(off+s*m,off+r*m,(k-s)*m,m)}else k++}}
+ if(lg){
+  var g=logoGeom(n),box=(g.L+g.pad*2)*m,cx=off+n*m/2,bx=cx-box/2,rad=box*.14;
+  x.fillStyle=bg;x.beginPath();
+  if(x.roundRect)x.roundRect(bx,bx,box,box,rad);else x.rect(bx,bx,box,box);
+  x.fill();
+  var sc=Math.min(g.L*m/lg.w,g.L*m/lg.h),dw=lg.w*sc,dh=lg.h*sc;
+  x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';
+  x.drawImage(lg.img,cx-dw/2,cx-dh/2,dw,dh);
+ }
+ return c;
+}
+function buildSVG(q,size,fg,bg,lg){
+ var n=q.getModuleCount(),t=n+QZ*2,d='';
+ for(var r=0;r<n;r++){var k=0;while(k<n){if(q.isDark(r,k)){var s=k;while(k<n&&q.isDark(r,k))k++;d+='M'+(s+QZ)+' '+(r+QZ)+'h'+(k-s)+'v1h-'+(k-s)+'z'}else k++}}
+ var o='<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="'+size+'" height="'+size+'" viewBox="0 0 '+t+' '+t+'" role="img" aria-label="QR code"><title>QR code</title>'
+  +'<rect width="'+t+'" height="'+t+'" fill="'+bg+'"/><path fill="'+fg+'" shape-rendering="crispEdges" d="'+d+'"/>';
+ if(lg){
+  var g=logoGeom(n),box=g.L+g.pad*2,c=t/2,sc=Math.min(g.L/lg.w,g.L/lg.h),dw=lg.w*sc,dh=lg.h*sc;
+  o+='<rect x="'+(c-box/2)+'" y="'+(c-box/2)+'" width="'+box+'" height="'+box+'" rx="'+(box*.14)+'" fill="'+bg+'"/>'
+   +'<image x="'+(c-dw/2)+'" y="'+(c-dh/2)+'" width="'+dw+'" height="'+dh+'" href="'+lg.url+'" xlink:href="'+lg.url+'"/>';
+ }
+ return o+'</svg>';
+}
+function lum(h){var c=[1,3,5].map(function(i){var u=parseInt(h.substr(i,2),16)/255;return u<=.03928?u/12.92:Math.pow((u+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function contrast(a,b){var A=lum(a),B=lum(b);return (Math.max(A,B)+.05)/(Math.min(A,B)+.05)}
+
+/* ---------- update / preview ---------- */
+function setMsg(t,cls){msgEl.textContent=t;msgEl.className='msg'+(cls?' '+cls:'')}
+function clearErrors(){
+ document.querySelectorAll('#fields .invalid').forEach(function(e){e.classList.remove('invalid');e.removeAttribute('aria-invalid');e.removeAttribute('aria-describedby')});
+ document.querySelectorAll('#fields .ferr').forEach(function(e){e.hidden=true;e.textContent=''});
+}
+function showFieldError(id,m){
+ var el=document.getElementById('f-'+id),er=document.getElementById('e-'+id);
+ if(!el)return;el.classList.add('invalid');el.setAttribute('aria-invalid','true');
+ if(er){er.textContent=m;er.hidden=false;el.setAttribute('aria-describedby','e-'+id)}
+ el.focus();
+}
+function clearPreview(){
+ cur=null;
+ if(lib==='failed'){qrBox.innerHTML='<div class="ph">The QR code library could not be loaded. Check your internet connection.<br><button type="button" class="btn ghost small" id="retry">Try again</button></div>';var rb=$('#retry');if(rb)rb.addEventListener('click',retryLib)}
+ else qrBox.innerHTML=PH;
+ dlPng.disabled=dlSvg.disabled=true;warnEl.textContent='';
+}
+function update(show){
+ clearErrors();
+ if(lib==='loading')return;
+ try{
+  if(lib!=='ready')throw new Error('The QR code library could not be loaded. Check your internet connection and refresh the page.');
+  var payload=BUILD[type]();
+  var fg=$('#fg').value,bg=$('#bg').value,size=+$('#size').value,lg=logo,q=makeQR(payload,!!lg);
+  var canvas=drawCanvas(q,PREVIEW_PX,fg,bg,lg);
+  qrBox.innerHTML='';canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Generated '+TYPES[type].label+' QR code');qrBox.appendChild(canvas);
+  cur={q:q,fg:fg,bg:bg,size:size,logo:lg,type:type};
+  dlPng.disabled=dlSvg.disabled=false;
+  var w=[],n=q.getModuleCount();
+  if(lum(fg)>lum(bg))w.push('Light code on a dark background: some scanners cannot read this. Test it first.');
+  else if(contrast(fg,bg)<4)w.push('Low contrast between code and background. Choose a darker code color for reliable scanning.');
+  if(Math.floor(size/(n+2*QZ))<3)w.push('This code is dense for the selected size. Choose a larger size for easier scanning.');
+  if(lg&&n>=57)w.push('Long content makes a dense code, and the logo covers part of it. Test the scan carefully or remove the logo.');
+  warnEl.textContent=w.join(' ');
+  if(show){
+   setMsg('QR code ready. Download it as PNG or SVG.','ok');
+   if(window.matchMedia&&window.matchMedia('(max-width:860px)').matches){
+    var rc=qrBox.getBoundingClientRect();
+    if(rc.top<0||rc.bottom>window.innerHeight)qrBox.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});
+   }
+  }else setMsg('');
+ }catch(e){
+  clearPreview();
+  if(show||!e.field)setMsg(e.message,'err');else setMsg('');
+  if(show&&e.field)showFieldError(e.field,e.message);
+ }
+}
+function schedule(){clearTimeout(timer);timer=setTimeout(function(){update(false)},180)}
+fieldsEl.addEventListener('input',schedule);
+fieldsEl.addEventListener('change',function(){syncWifi();schedule()});
+['fg','bg','size'].forEach(function(i){$('#'+i).addEventListener('input',schedule)});
+$('#gen').addEventListener('click',function(){clearTimeout(timer);update(true)});
+
+/* ---------- logo ---------- */
+logoIn.addEventListener('change',function(){
+ var f=logoIn.files&&logoIn.files[0];if(!f)return;
+ if(!/^image\/(png|jpeg|webp|svg\+xml)$/.test(f.type)){setMsg('Upload a PNG, JPG, WebP or SVG image.','err');logoIn.value='';return}
+ if(f.size>2*1024*1024){setMsg('That logo is larger than 2 MB. Choose a smaller image.','err');logoIn.value='';return}
+ var rd=new FileReader();
+ rd.onload=function(){var img=new Image();
+  img.onload=function(){
+   try{
+    var vec=f.type==='image/svg+xml',iw=img.naturalWidth,ih=img.naturalHeight,dims=!!(iw&&ih);
+    if(!dims)iw=ih=512; /* SVG files without a stated size */
+    var k=Math.min(1,512/Math.max(iw,ih)),w=Math.max(1,Math.round(iw*k)),h=Math.max(1,Math.round(ih*k)),
+        c=document.createElement('canvas');c.width=w;c.height=h;
+    var x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(img,0,0,w,h);
+    /* Raster logos are shrunk to at most 512 px so the SVG download stays small; vector logos stay vector in the SVG. */
+    logo={img:c,w:w,h:h,url:(vec&&dims)?rd.result:c.toDataURL('image/png')};
+   }catch(e){setMsg('That image could not be used. Try another file.','err');logoIn.value='';return}
+   rmLogo.hidden=false;update(false);if(cur)setMsg('Logo added. Error correction set to highest level.','ok');
+  };
+  img.onerror=function(){setMsg('That image could not be read. Try another file.','err');logoIn.value=''};
+  img.src=rd.result};
+ rd.onerror=function(){setMsg('That file could not be read.','err')};
+ rd.readAsDataURL(f);
+});
+rmLogo.addEventListener('click',function(){logo=null;logoIn.value='';rmLogo.hidden=true;update(false)});
+
+/* ---------- downloads ---------- */
+function save(blob,name){var a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},1500)}
+function fname(c,ext){return 'qr-code-'+c.type+'-'+c.size+'px.'+ext}
+dlPng.addEventListener('click',function(){
+ if(!cur)return;var c=cur;
+ try{
+  drawCanvas(c.q,c.size,c.fg,c.bg,c.logo).toBlob(function(b){if(!b){setMsg('PNG export failed. Try a smaller size.','err');return}save(b,fname(c,'png'))},'image/png');
+ }catch(e){setMsg('PNG export failed. Try a smaller size.','err')}
+});
+dlSvg.addEventListener('click',function(){
+ if(!cur)return;var c=cur;
+ save(new Blob([buildSVG(c.q,c.size,c.fg,c.bg,c.logo)],{type:'image/svg+xml;charset=utf-8'}),fname(c,'svg'));
+});
+
+/* ---------- library loading (CDN with fallback) ---------- */
+var SRC=['https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js','https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js'];
+function ready(){
+ qrcode.stringToBytes=utf8Bytes;lib='ready';update(false);
+}
+function loadFrom(i){
+ if(i>=SRC.length){lib='failed';update(false);return}
+ var s=document.createElement('script');s.src=SRC[i];s.crossOrigin='anonymous';s.referrerPolicy='no-referrer';
+ s.onload=function(){if(typeof qrcode!=='undefined')ready();else loadFrom(i+1)};
+ s.onerror=function(){s.remove();loadFrom(i+1)};
+ document.head.appendChild(s);
+}
+function retryLib(){lib='loading';setMsg('');qrBox.innerHTML='<div class="ph">Loading the QR code library…</div>';loadFrom(0)}
+
+/* ---------- init ---------- */
+$('#year').textContent=new Date().getFullYear();
+setType('url');
+if(typeof qrcode!=='undefined')ready();else loadFrom(1); /* the first CDN tag failed, so try the second one */
+})();
+</script>
+</body>
+</html>
