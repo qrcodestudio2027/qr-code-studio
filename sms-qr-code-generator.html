@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Free SMS QR Code Generator | Create SMS QR Codes Online</title>
+<meta name="description" content="Create a free SMS QR code online. Let people scan to open their messaging app with your phone number and a pre-filled text message. No sign-up required.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://qrcodestudio2027.github.io/qr-code-studio/sms-qr-code-generator.html">
+
+<meta property="og:title" content="Free SMS QR Code Generator | QR Code Studio">
+<meta property="og:description" content="Create an SMS QR code with a phone number and optional pre-filled message.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qrcodestudio2027.github.io/qr-code-studio/sms-qr-code-generator.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Free SMS QR Code Generator",
+  "description": "Create an SMS QR code with a phone number and optional pre-filled text message.",
+  "url": "https://qrcodestudio2027.github.io/qr-code-studio/sms-qr-code-generator.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "QR Code Studio",
+    "url": "https://qrcodestudio2027.github.io/qr-code-studio/"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an SMS QR code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An SMS QR code contains a phone number and optionally a text message. Scanning it can open a compatible messaging app with those details filled in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I create an SMS QR code for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open QR Code Studio, select SMS, enter a phone number, optionally add a message, generate your code and download it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does scanning an SMS QR code send a text automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Scanning opens a compatible messaging app with the number and optional message. The user must review and send the message."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add a pre-filled message?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can include an optional text message that appears in the messaging app when the QR code is scanned."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I print an SMS QR code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can add an SMS QR code to flyers, business cards, posters and packaging. Always test it before printing."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+:root {
+  --green: #174b38;
+  --dark: #103728;
+  --cream: #faf9f5;
+  --white: #fff;
+  --text: #202820;
+  --muted: #68736b;
+  --border: #e5e7df;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+a { color: var(--green); }
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+.nav {
+  max-width: 1050px;
+  margin: auto;
+  padding: 17px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.brand {
+  color: var(--green);
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+}
+.nav a:last-child {
+  text-decoration: none;
+  font-weight: 700;
+}
+main {
+  max-width: 850px;
+  margin: 48px auto;
+  padding: 0 22px;
+}
+.hero {
+  text-align: center;
+  margin-bottom: 38px;
+}
+.eyebrow {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -1.4px;
+  margin: 12px 0;
+}
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 17px;
+}
+.actions { margin-top: 25px; }
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  border-radius: 9px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+.btn:hover { background: var(--dark); }
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px 0;
+}
+h2 {
+  color: var(--dark);
+  font-size: 25px;
+  line-height: 1.3;
+  margin-top: 0;
+}
+h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+p { margin-top: 8px; }
+li { margin: 8px 0; }
+.steps { padding-left: 22px; }
+.note {
+  background: #f1f5ef;
+  border-left: 4px solid var(--green);
+  border-radius: 5px;
+  padding: 14px 17px;
+  margin: 20px 0;
+}
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+.links a {
+  display: block;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 13px;
+  text-decoration: none;
+  font-weight: 700;
+}
+footer {
+  margin-top: 55px;
+  padding: 25px 20px;
+  background: white;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+footer a {
+  margin: 0 7px;
+  text-decoration: none;
+}
+@media(max-width:600px) {
+  main { margin: 30px auto; padding: 0 16px; }
+  .card { padding: 19px; }
+  .nav { padding: 14px 16px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="./">QR Code Studio</a>
+    <a href="./#generator">Open QR Generator →</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">Free Online QR Tool</div>
+  <h1>Free SMS QR Code Generator</h1>
+  <p>
+    Make it easier for people to send you a text message.
+    Create an SMS QR code with your phone number and an optional
+    pre-filled message. Scan to open a compatible messaging app.
+  </p>
+  <div class="actions">
+    <a class="btn" href="./#generator">Create Your SMS QR Code</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>What Is an SMS QR Code?</h2>
+  <p>
+    An SMS QR code is a scannable code that contains a phone number
+    and can include a text message. When someone scans it with a
+    compatible device, their messaging application can open with
+    the details already filled in.
+  </p>
+  <p>
+    It makes it easier to start a text conversation without manually
+    typing a phone number or writing the first message.
+  </p>
+  <div class="note">
+    <strong>Important:</strong> An SMS QR code does not send a message
+    automatically. The person scanning it must review and send the text.
+    Their device and messaging app must support the SMS link format.
+  </div>
+</section>
+
+<section class="card">
+  <h2>How to Create an SMS QR Code for Free</h2>
+  <ol class="steps">
+    <li>Open the <a href="./#generator">QR Code Studio generator</a>.</li>
+    <li>Select the SMS option in the QR code type selector.</li>
+    <li>Enter the phone number, including the country code when needed.</li>
+    <li>Add an optional pre-filled text message.</li>
+    <li>Generate your QR code.</li>
+    <li>Customize the colors or size if required.</li>
+    <li>Download the QR code and test it with a phone before sharing.</li>
+  </ol>
+  <a class="btn" href="./#generator">Generate SMS QR Code</a>
+</section>
+
+<section class="card">
+  <h2>Where Can You Use an SMS QR Code?</h2>
+
+  <h3>Business Enquiries</h3>
+  <p>
+    Let potential customers start a text conversation with your business
+    using a printed QR code.
+  </p>
+
+  <h3>Customer Feedback</h3>
+  <p>
+    Add an SMS QR code to receipts or feedback cards to make it easier
+    for customers to send comments.
+  </p>
+
+  <h3>Events and Invitations</h3>
+  <p>
+    Give attendees a convenient way to send a confirmation or enquiry
+    using their messaging application.
+  </p>
+
+  <h3>Flyers and Posters</h3>
+  <p>
+    Include a scannable contact option in local promotions,
+    advertisements and announcements.
+  </p>
+
+  <h3>Product Packaging</h3>
+  <p>
+    Help customers contact your support number with a quick scan.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Benefits of Using an SMS QR Code</h2>
+  <ul>
+    <li><strong>Easy contact:</strong> Start a text message with one scan.</li>
+    <li><strong>Less typing:</strong> Avoid manually entering a phone number.</li>
+    <li><strong>Pre-filled message:</strong> Give users a useful starting point.</li>
+    <li><strong>Printed or digital:</strong> Share the code on many types of materials.</li>
+    <li><strong>Convenient:</strong> Make contacting your business simpler.</li>
+    <li><strong>Free creation:</strong> Generate a QR code without signing up.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Tips for a Reliable SMS QR Code</h2>
+  <ul>
+    <li>Enter the correct phone number and country code.</li>
+    <li>Use a dark QR pattern on a light background.</li>
+    <li>Keep enough clear space around the code.</li>
+    <li>Print it at a size that is easy to scan.</li>
+    <li>Test the code on different phones and messaging apps.</li>
+    <li>Check the pre-filled message before printing or sharing.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>SMS QR Code vs. Phone QR Code</h2>
+  <p>
+    An SMS QR code is designed to open a messaging application with
+    a phone number and optional text. A phone QR code is generally
+    used to open the phone dialer with a number ready to call.
+  </p>
+  <p>
+    Choose SMS when you want people to send a text. Choose a phone
+    QR code when you want them to call.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>1. Is this SMS QR code generator free?</h3>
+  <p>
+    Yes. QR Code Studio lets you create an SMS QR code for free
+    without creating an account.
+  </p>
+
+  <h3>2. Can I add a message to the QR code?</h3>
+  <p>
+    Yes. You can include an optional pre-filled text message
+    along with the phone number.
+  </p>
+
+  <h3>3. Does scanning send an SMS automatically?</h3>
+  <p>
+    No. Scanning opens a compatible messaging app. The user
+    must review and send the message.
+  </p>
+
+  <h3>4. Should I include the country code?</h3>
+  <p>
+    Including the country code is recommended when the QR code
+    may be scanned by people in different regions.
+  </p>
+
+  <h3>5. Can I use an SMS QR code on a poster?</h3>
+  <p>
+    Yes. You can use it on posters, flyers, business cards,
+    packaging and other printed materials.
+  </p>
+
+  <h3>6. Does it work on iPhone and Android?</h3>
+  <p>
+    Modern phones can scan QR codes, but the exact SMS experience
+    depends on the device, operating system and messaging app.
+    Test your code on the devices your audience uses.
+  </p>
+
+  <h3>7. Do I need an app to create an SMS QR code?</h3>
+  <p>
+    No. You can create the code online with QR Code Studio
+    using a web browser.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Explore More Free QR Code Tools</h2>
+  <div class="links">
+    <a href="./">Free QR Code Generator</a>
+    <a href="./wifi-qr-code-generator.html">WiFi QR Code Generator</a>
+    <a href="./whatsapp-qr-code-generator.html">WhatsApp QR Code Generator</a>
+    <a href="./email-qr-code-generator.html">Email QR Code Generator</a>
+    <a href="./text-to-qr.html">Text to QR Code</a>
+    <a href="./qr-code-generator-with-logo.html">QR Code Generator with Logo</a>
+    <a href="./vcard-qr-code-generator.html">vCard QR Code Generator</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 QR Code Studio. Free QR code tools for everyone.</p>
+  <p>
+    <a href="./">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./contact.html">Contact</a>
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms</a>
+  </p>
+</footer>
+
+</body>
+</html>
