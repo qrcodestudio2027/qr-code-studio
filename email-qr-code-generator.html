@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Free Email QR Code Generator – Create Email QR Codes | QR Code Studio</title>
+
+<meta name="description" content="Create a free email QR code online. Let people scan to send you an email with a pre-filled recipient, subject and message. No sign-up required.">
+
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://qrcodestudio2027.github.io/qr-code-studio/email-qr-code-generator.html">
+
+<meta property="og:title" content="Free Email QR Code Generator | QR Code Studio">
+<meta property="og:description" content="Make an email QR code for free. Share your email address and pre-filled message with one scan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qrcodestudio2027.github.io/qr-code-studio/email-qr-code-generator.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Free Email QR Code Generator",
+  "description": "Create a free email QR code with a recipient, subject and pre-filled message.",
+  "url": "https://qrcodestudio2027.github.io/qr-code-studio/email-qr-code-generator.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "QR Code Studio",
+    "url": "https://qrcodestudio2027.github.io/qr-code-studio/"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an email QR code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An email QR code contains an email link that opens a compatible email app with the recipient address and optional subject and message filled in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I create an email QR code for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open QR Code Studio, select Email, enter the recipient address and optional subject and message, then generate and download your QR code."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add a subject to an email QR code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can include an optional subject and pre-filled message so people can start an email more easily."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an email QR code send an email automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Scanning opens a compatible email application. The person scanning must review and send the email themselves."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I print an email QR code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Download the QR code and add it to business cards, flyers, brochures, packaging or other printed materials. Test it before printing."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+:root {
+  --green: #174b38;
+  --green-dark: #103728;
+  --cream: #faf9f5;
+  --white: #ffffff;
+  --text: #202820;
+  --muted: #68736b;
+  --border: #e5e7df;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+a { color: var(--green); }
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+.nav {
+  max-width: 1050px;
+  margin: auto;
+  padding: 17px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.brand {
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--green);
+}
+.nav a:last-child {
+  text-decoration: none;
+  font-weight: 700;
+}
+main {
+  max-width: 850px;
+  margin: 48px auto;
+  padding: 0 22px;
+}
+.hero {
+  text-align: center;
+  margin-bottom: 38px;
+}
+.eyebrow {
+  color: var(--green);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+h1 {
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.15;
+  margin: 12px 0;
+  letter-spacing: -1.4px;
+}
+.hero p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 17px;
+}
+.actions {
+  margin-top: 25px;
+}
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  padding: 13px 23px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.btn:hover { background: var(--green-dark); }
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px 0;
+}
+h2 {
+  font-size: 25px;
+  line-height: 1.3;
+  margin-top: 0;
+  color: var(--green-dark);
+}
+h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+p { margin-top: 8px; }
+li { margin: 8px 0; }
+.steps {
+  padding-left: 22px;
+}
+.note {
+  background: #f1f5ef;
+  border-left: 4px solid var(--green);
+  padding: 14px 17px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+.links a {
+  display: block;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+footer {
+  margin-top: 55px;
+  background: white;
+  border-top: 1px solid var(--border);
+  padding: 25px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+footer a {
+  margin: 0 7px;
+  text-decoration: none;
+}
+@media(max-width:600px) {
+  main { margin: 30px auto; padding: 0 16px; }
+  .card { padding: 19px; }
+  .nav { padding: 14px 16px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="./">QR Code Studio</a>
+    <a href="./#generator">Open QR Generator →</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">Free Online QR Tool</div>
+  <h1>Free Email QR Code Generator</h1>
+  <p>
+    Make it easier for customers, clients and visitors to contact you.
+    Create an email QR code that opens an email app with your recipient
+    address, subject and optional message ready to use.
+  </p>
+  <div class="actions">
+    <a class="btn" href="./#generator">Create Your Email QR Code</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>What Is an Email QR Code?</h2>
+  <p>
+    An email QR code is a scannable code that contains a special email link.
+    When someone scans it with a compatible phone, their email application
+    can open with the recipient address already filled in.
+  </p>
+  <p>
+    You can also add a subject line and a pre-written message. This saves
+    people from typing your email address manually and makes contacting
+    your business more convenient.
+  </p>
+  <div class="note">
+    <strong>Important:</strong> Scanning does not send an email automatically.
+    The person scanning the code must review and send the message.
+  </div>
+</section>
+
+<section class="card">
+  <h2>How to Create an Email QR Code for Free</h2>
+  <ol class="steps">
+    <li>Open the <a href="./#generator">QR Code Studio QR generator</a>.</li>
+    <li>Select the Email option from the available QR code types.</li>
+    <li>Enter the email address where you want to receive messages.</li>
+    <li>Add an optional subject line.</li>
+    <li>Enter an optional pre-filled message.</li>
+    <li>Generate your QR code and customize its appearance if needed.</li>
+    <li>Download the QR code and scan-test it before sharing.</li>
+  </ol>
+  <a class="btn" href="./#generator">Generate Email QR Code</a>
+</section>
+
+<section class="card">
+  <h2>Where Can You Use an Email QR Code?</h2>
+
+  <h3>Business Cards</h3>
+  <p>
+    Add an email QR code to your business card so potential customers
+    can start an email without typing your address.
+  </p>
+
+  <h3>Product Packaging</h3>
+  <p>
+    Let customers contact your support team with questions, feedback
+    or product-related requests.
+  </p>
+
+  <h3>Flyers and Brochures</h3>
+  <p>
+    Include a scannable contact option in promotional materials,
+    event handouts and printed advertisements.
+  </p>
+
+  <h3>Restaurants and Local Businesses</h3>
+  <p>
+    Make it easier for visitors to send booking enquiries, feedback
+    or business questions.
+  </p>
+
+  <h3>Events and Conferences</h3>
+  <p>
+    Share a contact method with attendees, partners and potential
+    collaborators through printed event materials.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Benefits of Using an Email QR Code</h2>
+  <ul>
+    <li><strong>Quick contact:</strong> People can open an email app with one scan.</li>
+    <li><strong>Fewer typing mistakes:</strong> The recipient address is already included.</li>
+    <li><strong>Pre-filled details:</strong> Add a subject and message to guide enquiries.</li>
+    <li><strong>Easy sharing:</strong> Use the code on digital or printed materials.</li>
+    <li><strong>Convenience:</strong> Make your contact information easier to access.</li>
+    <li><strong>Free creation:</strong> Create a QR code without signing up.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Tips for a QR Code That Scans Reliably</h2>
+  <ul>
+    <li>Use a dark QR pattern against a light background.</li>
+    <li>Keep enough clear space around the QR code.</li>
+    <li>Avoid making the printed QR code too small.</li>
+    <li>Test it with more than one phone before printing.</li>
+    <li>Make sure the email address and pre-filled details are correct.</li>
+    <li>Use a high-quality PNG or SVG file for your design.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Email QR Code vs. Regular Email Address</h2>
+  <p>
+    A regular email address requires someone to open an email application
+    and type or copy your address. An email QR code can make this process
+    quicker by opening a compatible email app with the recipient and
+    optional message details already filled in.
+  </p>
+  <p>
+    Both methods still require the sender to review and send the email.
+    A QR code simply makes the first step easier.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>1. Is the email QR code generator free?</h3>
+  <p>
+    Yes. You can use QR Code Studio to create an email QR code for free
+    without creating an account.
+  </p>
+
+  <h3>2. Can I add a subject line?</h3>
+  <p>
+    Yes. Add an optional subject so it appears in the email draft
+    when someone scans your code.
+  </p>
+
+  <h3>3. Can I add a pre-written message?</h3>
+  <p>
+    Yes. You can include an optional message that appears in the
+    email body when a compatible email app opens.
+  </p>
+
+  <h3>4. Does scanning send the email automatically?</h3>
+  <p>
+    No. Scanning opens a compatible email application. The sender
+    must review the details and tap Send.
+  </p>
+
+  <h3>5. Can I use the QR code on business cards?</h3>
+  <p>
+    Yes. You can print it on business cards, flyers, brochures,
+    packaging and other marketing materials.
+  </p>
+
+  <h3>6. Will it work on iPhone and Android?</h3>
+  <p>
+    Most modern iPhones and Android phones can scan QR codes.
+    The email link opens a compatible email application if one is available.
+  </p>
+
+  <h3>7. Should I test my QR code before printing?</h3>
+  <p>
+    Yes. Scan it with different devices and confirm that the recipient,
+    subject and message appear correctly before printing large quantities.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Explore More Free QR Code Tools</h2>
+  <div class="links">
+    <a href="./">Free QR Code Generator</a>
+    <a href="./wifi-qr-code-generator.html">WiFi QR Code Generator</a>
+    <a href="./whatsapp-qr-code-generator.html">WhatsApp QR Code Generator</a>
+    <a href="./text-to-qr.html">Text to QR Code</a>
+    <a href="./qr-code-generator-with-logo.html">QR Code Generator with Logo</a>
+    <a href="./vcard-qr-code-generator.html">vCard QR Code Generator</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 QR Code Studio. Free QR code tools for everyone.</p>
+  <p>
+    <a href="./">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./contact.html">Contact</a>
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms</a>
+  </p>
+</footer>
+
+</body>
+</html>
