@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://qrcodestudio2027.github.io/qr-code-studio/sitemap.xml
